@@ -1,0 +1,103 @@
+{
+ "manifest_version": 3,
+ "name": "Evelyn Pink",
+ "version": "1.0",
+ "description": "A soft pink theme with a rosy frame and a pale pink toolbar.",
+ "icons": {
+  "16": "icon16.png",
+  "48": "icon48.png",
+  "128": "icon128.png"
+ },
+ "theme": {
+  "colors": {
+   "frame": [
+    202,
+    153,
+    171
+   ],
+   "frame_inactive": [
+    202,
+    153,
+    171
+   ],
+   "ntp_background": [
+    202,
+    153,
+    171
+   ],
+   "tab_text": [
+    76,
+    18,
+    8
+   ],
+   "tab_background_text": [
+    76,
+    18,
+    8
+   ],
+   "tab_background_text_inactive": [
+    76,
+    18,
+    8
+   ],
+   "bookmark_text": [
+    76,
+    18,
+    8
+   ],
+   "omnibox_text": [
+    76,
+    18,
+    8
+   ],
+   "ntp_text": [
+    76,
+    18,
+    8
+   ],
+   "toolbar": [
+    228,
+    205,
+    221
+   ],
+   "omnibox_background": [
+    247,
+    238,
+    244
+   ],
+   "toolbar_button_icon": [
+    123,
+    29,
+    38
+   ],
+   "ntp_link": [
+    123,
+    29,
+    38
+   ],
+   "frame_incognito": [
+    123,
+    29,
+    38
+   ],
+   "frame_incognito_inactive": [
+    123,
+    29,
+    38
+   ],
+   "tab_background_text_incognito": [
+    247,
+    238,
+    244
+   ],
+   "tab_background_text_incognito_inactive": [
+    247,
+    238,
+    244
+   ]
+  },
+  "properties": {
+   "ntp_logo_alternate": 1
+  }
+ }
+}
